@@ -1,41 +1,47 @@
 {
-  "tagName": "v1.5.6",
-  "version": "1.5.6",
-  "name": "MikuDesk v1.5.6",
-  "body": "## MikuDesk v1.5.6 更新内容\n\n- **混合双轨应用内自动更新（无需商业代码签名证书）**：\n  - **极速增量热更新（`~1.6 MB`）**：日常更新仅下载轻量热更新包并逐文件校验 SHA-256 原子解压，点击「立即重启生效」秒级完成；内置 `shellApiVersion` 壳子兼容校验与**连续两次启动异常自动回滚内置版**保护，并支持托盘「检查更新」与一键「回退内置版」。\n  - **全平台完整包一键覆盖升级**：**Windows 安装版（`Setup.exe /S`）**、**Windows 便携版（同目录平滑替换原 `.exe` 并保留配置数据）** 与 **macOS 桌面端（自动挂载 `.dmg` 覆写 `.app` 并重启）** 均支持应用内带进度条下载、SHA-256 校验与自动重启安装。\n  - **校园网双源加速**：新增常驻服务端 10 分钟缓存源（`GET /api/update/latest`），无服务端时回退 GitHub Releases API；下载自动支持国内加速镜像回退与自定义加速前缀。\n- **随版附件**：本版 Release 同步提供 **Windows x64（便携版 / 安装版 / CLI）**、**macOS Apple Silicon**、**极速热更新包（`.json.gz`）** 与 **纯净便携源码包（`MikuDesk-source-v1.5.6.zip`）**。\n\n<!-- mikudesk:shellApiVersion=1 -->",
-  "htmlUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.6",
-  "publishedAt": "2026-12-03T17:35:57.730Z",
+  "tagName": "v1.5.7",
+  "version": "1.5.7",
+  "name": "MikuDesk v1.5.7",
+  "body": "## MikuDesk v1.5.7 更新内容\n\n- **Android 独立端补齐 `1.6 MB` 极速增量热更新**：\n  - 为 `Android/project/nodejs-project/index.js`、`MikuKeepAlivePlugin.java` 与 `updater.js` 补全热更新引导、崩溃自动回滚及原生 `MikuAndroid.restartApp()` 一键重启生效；日常更新无需重复安装 `56 MB` APK，同时弹窗保留「下载完整 APK」入口。\n- **公开通道全面分发 Android APK 与桌面端**：\n  - [`Gekota0115/MikuDesk-Releases`](https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.7) 同步提供 `MikuDesk-android-arm64.apk`、Windows（便携版/安装版/CLI）、macOS DMG 及跨端通用 `MikuDesk-hotpatch-v1.5.7.json.gz`，零依赖任何个人服务器。\n\n<!-- mikudesk:shellApiVersion=1 -->",
+  "htmlUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.7",
+  "publishedAt": "2026-12-03T18:48:58.544Z",
   "shellApiVersion": 1,
   "assets": [
     {
-      "name": "MikuDesk-hotpatch-v1.5.6.json.gz",
-      "size": 1700159,
-      "digest": "sha256:c8a87e04e76cf55e8945426e7e78d51e5fd136ff82a921bfe72dab0a55fe265a",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.6/MikuDesk-hotpatch-v1.5.6.json.gz"
+      "name": "MikuDesk-hotpatch-v1.5.7.json.gz",
+      "size": 1700726,
+      "digest": "sha256:08b29d083edba6111cb1d32b297886f47bf7ee00864e4d98aef8a22a6c721a68",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.7/MikuDesk-hotpatch-v1.5.7.json.gz"
     },
     {
       "name": "MikuDesk-win-x64-Portable.exe",
-      "size": 83498999,
-      "digest": "sha256:8fbe07fa1cf0849845395c26fd5df56b9a61421eca3b4fa28092fbd1dc3b4f20",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.6/MikuDesk-win-x64-Portable.exe"
+      "size": 83501478,
+      "digest": "sha256:647bfd79c51ac1d435eaae3567945ece59283d2a6cb59963a61d85712efe8426",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.7/MikuDesk-win-x64-Portable.exe"
     },
     {
       "name": "MikuDesk-win-x64-Setup.exe",
-      "size": 91932575,
-      "digest": "sha256:5321ca9f10fbef68c0d3e8959ce8202e3bb62f139d27a334f0ffc833174f46cf",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.6/MikuDesk-win-x64-Setup.exe"
+      "size": 91933120,
+      "digest": "sha256:ca57a28a8be5738135c515334d6f8a2b2d03a7069e0c8390321cfa7779c2d577",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.7/MikuDesk-win-x64-Setup.exe"
     },
     {
       "name": "MikuDesk-win-x64-cli.exe",
-      "size": 85896704,
-      "digest": "sha256:3023a0cf270af2c80186fae2487fb0bb5c8902ee59750106cb39cbd6a366ce34",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.6/MikuDesk-win-x64-cli.exe"
+      "size": 85897216,
+      "digest": "sha256:60faa07d94a2e5846c76a8134087e1163023a092553e79acd5095ea7b0d41014",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.7/MikuDesk-win-x64-cli.exe"
     },
     {
       "name": "MikuDesk-mac-arm64.dmg",
-      "size": 100680556,
-      "digest": "sha256:f5f69da18326dabc2eabe2c3f3b58d989e8fa489ff5bf2c10d8522370398c6f5",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.6/MikuDesk-mac-arm64.dmg"
+      "size": 100669412,
+      "digest": "sha256:93a551addf718da9ccf2481e0f0acdf88594fd839fef2c585c1f5529d53beaf5",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.7/MikuDesk-mac-arm64.dmg"
+    },
+    {
+      "name": "MikuDesk-android-arm64.apk",
+      "size": 56489196,
+      "digest": "sha256:61d54208da130cabb6b69b9e4c8c90c706996fbdef6ec0d7f3f68c572f577568",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.7/MikuDesk-android-arm64.apk"
     }
   ]
 }
