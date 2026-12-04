@@ -1,17 +1,17 @@
 {
-  "tagName": "v1.5.7",
-  "version": "1.5.7",
-  "name": "MikuDesk v1.5.7",
-  "body": "## MikuDesk v1.5.7 更新内容\n\n- **Android 独立端补齐 `1.6 MB` 极速增量热更新**：\n  - 为 `Android/project/nodejs-project/index.js`、`MikuKeepAlivePlugin.java` 与 `updater.js` 补全热更新引导、崩溃自动回滚及原生 `MikuAndroid.restartApp()` 一键重启生效；日常更新无需重复安装 `56 MB` APK，同时弹窗保留「下载完整 APK」入口。\n- **公开通道全面分发 Android APK 与桌面端**：\n  - [`Gekota0115/MikuDesk-Releases`](https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.7) 同步提供 `MikuDesk-android-arm64.apk`、Windows（便携版/安装版/CLI）、macOS DMG 及跨端通用 `MikuDesk-hotpatch-v1.5.7.json.gz`，零依赖任何个人服务器。\n\n<!-- mikudesk:shellApiVersion=1 -->",
-  "htmlUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.7",
-  "publishedAt": "2026-12-03T18:48:58.544Z",
+  "tagName": "v1.5.7.01",
+  "version": "1.5.7.01",
+  "name": "MikuDesk v1.5.7.01",
+  "body": "## MikuDesk v1.5.7.01\n\n- **收紧 AI 课堂笔记反幻觉规则**：明确禁止脑补逐字稿与 PPT 画面中未提及的平台/软件名称（如「雨课堂」「学习通」等）与签到/提交方式；无 PPT 关键帧时附带严格防臆测提示。\n- **课堂要求附带证据来源（source_ref）**：`alerts` 支持输出 `source_ref`（时间戳或 PPT 帧号），并在客户端「考试与课堂要求」展示依据来源。\n- **支持四段式小版本极速热更新**：引入 `hotpatchVersion`，日常小改动可直接推送 ~1.6 MB 热更新包，无需重打完整安装包。\n\n<!-- mikudesk:shellApiVersion=1 -->",
+  "htmlUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.7.01",
+  "publishedAt": "2026-12-04T13:40:12.373Z",
   "shellApiVersion": 1,
   "assets": [
     {
-      "name": "MikuDesk-hotpatch-v1.5.7.json.gz",
-      "size": 1700726,
-      "digest": "sha256:08b29d083edba6111cb1d32b297886f47bf7ee00864e4d98aef8a22a6c721a68",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.7/MikuDesk-hotpatch-v1.5.7.json.gz"
+      "name": "MikuDesk-hotpatch-v1.5.7.01.json.gz",
+      "size": 1701621,
+      "digest": "sha256:2334cc4da313dd75a642b113a3566319270d730e791490df96dea5320391736e",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.7.01/MikuDesk-hotpatch-v1.5.7.01.json.gz"
     },
     {
       "name": "MikuDesk-win-x64-Portable.exe",
