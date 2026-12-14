@@ -1,47 +1,41 @@
 {
-  "tagName": "v1.5.8",
-  "version": "1.5.8",
-  "name": "MikuDesk v1.5.8",
-  "body": "## MikuDesk v1.5.8\n\n- **彻底解决学习通 ~7 天登录过期（服务端自动重登 + 心跳保活 + 三端免重登）**：\n  - `app/src/auth.js` 对齐 `ChaoxingSignFaker` 新增 `loginWithPassword`（`fanyalogin` + AES-128-CBC 加密），服务端 `.env` 可选配置 `CX_PHONE` / `CX_PASSWORD`（仅存服务端、不入库、客户端不存密码）。\n  - 服务端统一实现并发互斥锁、30 分钟失败冷却、4 小时心跳保活与 **100% 保留原真机 OAID / 32 位 `uniqueId` / 机型 / `fid` 设备指纹** 的自动重登机制，覆盖签到、群聊、作业同步与回放拉流全链路，并新增 `POST /api/notes/session/relogin` 一键实测接口。\n  - 新增 Bearer `API_TOKEN` 强鉴权接口 `GET /api/notes/session`，macOS / Windows / Android 三端遇到本地登录过期时自动无感从常驻服务器拉取最新有效会话（主动退出登录换号不误拉回）。\n- **合入反幻觉 `source_ref` 证据溯源与四段式热更新支持**：\n  - 严禁脑补逐字稿与 PPT 画面未提及的平台/软件名，课堂要求新增时间戳/PPT 帧依据来源显示，并支持四段式热更新版本号。\n\n<!-- mikudesk:shellApiVersion=1 -->",
-  "htmlUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.8",
-  "publishedAt": "2026-12-06T11:48:41.093Z",
+  "tagName": "v1.5.9",
+  "version": "1.5.9",
+  "name": "MikuDesk v1.5.9",
+  "body": "## MikuDesk v1.5.9\n\n### 新增：按课表请假系统（免签不停录课 + QQ Bot 双重提醒）\n- **当周课表请假勾选**：在「AI 笔记 → 我的课程表」顶部新增「请假勾选」批量模式，也可点击单节课程抽屉一键「标记请假 / 取消请假」，三端实时同步，重新同步课表不丢失请假记录。\n- **精准免签、保留录课**：请假节次自动跳过课前投屏二维码监看、群聊轮询签到与客户端自动中继代签（支持连堂边界精准区分；手动签到仍可使用），同时保留自动录课、PPT 关键帧与 AI 课堂总结。\n- **QQ Bot 双重提醒与轻提示**：标记请假时立刻发送确认，课前 30 分钟二次提醒记得向老师请假；若老师在请假节次发起签到，跳过并发送一条轻提示。\n- **多端课表同步优化**：打开课表与 SSE `schedule_updated` 实时合并服务端课表状态。\n\n<!-- mikudesk:shellApiVersion=1 -->",
+  "htmlUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.9",
+  "publishedAt": "2026-12-14T12:16:13.193Z",
   "shellApiVersion": 1,
   "assets": [
     {
-      "name": "MikuDesk-hotpatch-v1.5.8.json.gz",
-      "size": 1706595,
-      "digest": "sha256:ed5340c4d7a34a55df3f667bfbcc5a0b2f73a60934356ff6e5cb080386b09a11",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.8/MikuDesk-hotpatch-v1.5.8.json.gz"
+      "name": "MikuDesk-hotpatch-v1.5.9.json.gz",
+      "size": 1710466,
+      "digest": "sha256:fcdc4f6877512ba8c53dd25da844c6298ddd8b1e3d16a4584d502968847e5ccc",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.9/MikuDesk-hotpatch-v1.5.9.json.gz"
     },
     {
       "name": "MikuDesk-win-x64-Portable.exe",
       "size": 83858164,
       "digest": "sha256:b043967ee4c9cc2a4e5b3b5ff2854f41fdb75da4deabd4cf5f1a688aed81d3c4",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.8/MikuDesk-win-x64-Portable.exe"
+      "downloadUrl": "https://mikudesk.duckdns.org/api/update/assets/v1.5.8/MikuDesk-win-x64-Portable.exe"
     },
     {
       "name": "MikuDesk-win-x64-Setup.exe",
       "size": 91269699,
       "digest": "sha256:53186109f505f13ba8c3c3857a1ed8876949a0e722b7cd81e843eb404d9b6178",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.8/MikuDesk-win-x64-Setup.exe"
+      "downloadUrl": "https://mikudesk.duckdns.org/api/update/assets/v1.5.8/MikuDesk-win-x64-Setup.exe"
     },
     {
       "name": "MikuDesk-win-x64-cli.exe",
       "size": 89652736,
       "digest": "sha256:88dda9a53a6746fef959f75f82f21db4490dd5d2cc47a8b5ee64ec42563be0da",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.8/MikuDesk-win-x64-cli.exe"
+      "downloadUrl": "https://mikudesk.duckdns.org/api/update/assets/v1.5.8/MikuDesk-win-x64-cli.exe"
     },
     {
       "name": "MikuDesk-mac-arm64.dmg",
       "size": 100656607,
       "digest": "sha256:54278218adc295576c51ad90fe822b48a3132f0991c4921dd031392dd2d277af",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.8/MikuDesk-mac-arm64.dmg"
-    },
-    {
-      "name": "MikuDesk-android-arm64.apk",
-      "size": 56495872,
-      "digest": "sha256:40fdc3404c364297e7635ef867fad04e61fd408d27131e59d7fcb2e7cff2b8f6",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.8/MikuDesk-android-arm64.apk"
+      "downloadUrl": "https://mikudesk.duckdns.org/api/update/assets/v1.5.8/MikuDesk-mac-arm64.dmg"
     }
   ]
 }
