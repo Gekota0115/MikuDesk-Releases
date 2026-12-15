@@ -36,6 +36,18 @@
       "size": 100656607,
       "digest": "sha256:54278218adc295576c51ad90fe822b48a3132f0991c4921dd031392dd2d277af",
       "downloadUrl": "https://mikudesk.duckdns.org/api/update/assets/v1.5.8/MikuDesk-mac-arm64.dmg"
+    },
+    {
+      "name": "MikuDesk-linux-x64.AppImage",
+      "size": 90267590,
+      "digest": "sha256:274cf159485df0ce171a35d028704e33f16ef631287665d3202aec40ad9bdc8a",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.9/MikuDesk-linux-x64.AppImage"
+    },
+    {
+      "name": "MikuDesk-linux-arm64.AppImage",
+      "size": 84803332,
+      "digest": "sha256:53bd82a4a6a4980d84370035b65d4b675e562aaee495f01659189d7ebc82eafa",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.9/MikuDesk-linux-arm64.AppImage"
     }
   ]
 }
