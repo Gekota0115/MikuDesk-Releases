@@ -1,53 +1,65 @@
 {
-  "tagName": "v1.5.9",
-  "version": "1.5.9",
-  "name": "MikuDesk v1.5.9",
-  "body": "## MikuDesk v1.5.9\n\n### 新增：按课表请假系统（免签不停录课 + QQ Bot 双重提醒）\n- **当周课表请假勾选**：在「AI 笔记 → 我的课程表」顶部新增「请假勾选」批量模式，也可点击单节课程抽屉一键「标记请假 / 取消请假」，三端实时同步，重新同步课表不丢失请假记录。\n- **精准免签、保留录课**：请假节次自动跳过课前投屏二维码监看、群聊轮询签到与客户端自动中继代签（支持连堂边界精准区分；手动签到仍可使用），同时保留自动录课、PPT 关键帧与 AI 课堂总结。\n- **QQ Bot 双重提醒与轻提示**：标记请假时立刻发送确认，课前 30 分钟二次提醒记得向老师请假；若老师在请假节次发起签到，跳过并发送一条轻提示。\n- **多端课表同步优化**：打开课表与 SSE `schedule_updated` 实时合并服务端课表状态。\n\n<!-- mikudesk:shellApiVersion=1 -->",
-  "htmlUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.9",
-  "publishedAt": "2026-12-14T12:16:13.193Z",
-  "shellApiVersion": 1,
+  "tagName": "v1.5.10",
+  "version": "1.5.10",
+  "name": "MikuDesk v1.5.10",
+  "body": "## MikuDesk v1.5.10（四端完整版）\n\n### 修复与优化\n- **修复 Mac / Windows / Linux 无法全屏问题**：Electron 外壳权限回调放行本机 `fullscreen` 及通知/剪贴板等权限，直播右上角全屏按钮与视频播放器自带全屏按钮恢复正常。\n- **全屏画质与快捷键完善**：进入全屏后无边框纯黑铺满画面；为 Windows / Linux 补齐 `F11` 窗口全屏快捷键；增强全屏切换错误提示。\n- **正式支持 Linux AppImage（x64 + ARM64）**：开箱兼容 Wayland/X11 与 Ubuntu 24.04+ AppArmor 沙箱，支持应用内原地自动更新与极速热更新。\n- **包含 v1.5.9 全部功能**：按课表请假免签（不停录课）+ QQ Bot 标记确认与课前 30 分钟双重提醒。\n\n> 本次升级包含桌面外壳修复（`shellApiVersion=2`），Windows / macOS / Linux / Android 老版本在应用内点击「检查更新」将自动引导下载完整安装包一键覆写。\n\n<!-- mikudesk:shellApiVersion=2 -->",
+  "htmlUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/tag/v1.5.10",
+  "publishedAt": "2026-12-23T08:20:43.455Z",
+  "shellApiVersion": 2,
   "assets": [
     {
-      "name": "MikuDesk-hotpatch-v1.5.9.json.gz",
-      "size": 1710466,
-      "digest": "sha256:fcdc4f6877512ba8c53dd25da844c6298ddd8b1e3d16a4584d502968847e5ccc",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.9/MikuDesk-hotpatch-v1.5.9.json.gz"
+      "name": "MikuDesk-hotpatch-v1.5.10.json.gz",
+      "size": 1711333,
+      "digest": "sha256:e54046b67a97995dffe943a8f757d0e924f846491a66f98c30c6a35d4f9f0ce4",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.10/MikuDesk-hotpatch-v1.5.10.json.gz"
     },
     {
       "name": "MikuDesk-win-x64-Portable.exe",
-      "size": 83858164,
-      "digest": "sha256:b043967ee4c9cc2a4e5b3b5ff2854f41fdb75da4deabd4cf5f1a688aed81d3c4",
-      "downloadUrl": "https://mikudesk.duckdns.org/api/update/assets/v1.5.8/MikuDesk-win-x64-Portable.exe"
+      "size": 83854441,
+      "digest": "sha256:c77b7a7a8622fe0d2922281d9ace966a7911e47456bd24ee39781bd60facd82f",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.10/MikuDesk-win-x64-Portable.exe"
     },
     {
       "name": "MikuDesk-win-x64-Setup.exe",
-      "size": 91269699,
-      "digest": "sha256:53186109f505f13ba8c3c3857a1ed8876949a0e722b7cd81e843eb404d9b6178",
-      "downloadUrl": "https://mikudesk.duckdns.org/api/update/assets/v1.5.8/MikuDesk-win-x64-Setup.exe"
+      "size": 91275807,
+      "digest": "sha256:9d6e19fc65f59eb384f3a2d527d4bcfe7e4e0a3d16b5822a2adf4ff69c418073",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.10/MikuDesk-win-x64-Setup.exe"
     },
     {
       "name": "MikuDesk-win-x64-cli.exe",
-      "size": 89652736,
-      "digest": "sha256:88dda9a53a6746fef959f75f82f21db4490dd5d2cc47a8b5ee64ec42563be0da",
-      "downloadUrl": "https://mikudesk.duckdns.org/api/update/assets/v1.5.8/MikuDesk-win-x64-cli.exe"
+      "size": 90009600,
+      "digest": "sha256:37cff42a50c46c369b41e0149fcd053d1cc643329456c114670127dcf7a0080f",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.10/MikuDesk-win-x64-cli.exe"
     },
     {
       "name": "MikuDesk-mac-arm64.dmg",
-      "size": 100656607,
-      "digest": "sha256:54278218adc295576c51ad90fe822b48a3132f0991c4921dd031392dd2d277af",
-      "downloadUrl": "https://mikudesk.duckdns.org/api/update/assets/v1.5.8/MikuDesk-mac-arm64.dmg"
+      "size": 100633504,
+      "digest": "sha256:7b84e0957ae02ece782b6c57828bb2c62f409455d304b5fb25eb71958ea8a3dc",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.10/MikuDesk-mac-arm64.dmg"
     },
     {
       "name": "MikuDesk-linux-x64.AppImage",
-      "size": 90267590,
-      "digest": "sha256:274cf159485df0ce171a35d028704e33f16ef631287665d3202aec40ad9bdc8a",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.9/MikuDesk-linux-x64.AppImage"
+      "size": 90267540,
+      "digest": "sha256:7a8097ab5790db2f793bf731e1c788c04f021102615933e70fb5968a974d90cb",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.10/MikuDesk-linux-x64.AppImage"
     },
     {
       "name": "MikuDesk-linux-arm64.AppImage",
-      "size": 84803332,
-      "digest": "sha256:53bd82a4a6a4980d84370035b65d4b675e562aaee495f01659189d7ebc82eafa",
-      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.9/MikuDesk-linux-arm64.AppImage"
+      "size": 84803290,
+      "digest": "sha256:b076cd0d905eb67e6d3c668d1241ce59672873596b076ca2e1f99b81c6198cf6",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.10/MikuDesk-linux-arm64.AppImage"
+    },
+    {
+      "name": "MikuDesk-android-arm64.apk",
+      "size": 56502772,
+      "digest": "sha256:9dc90b092416bbfdc26faa0a7fa1a3152c167934f60231fb1b83b4742a284750",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.10/MikuDesk-android-arm64.apk"
+    },
+    {
+      "name": "MikuDesk-android-universal.apk",
+      "size": 158234849,
+      "digest": "sha256:0f47a755945656336920dcd8946b8437d535a634399b76e7b3a730d7c61b15e5",
+      "downloadUrl": "https://github.com/Gekota0115/MikuDesk-Releases/releases/download/v1.5.10/MikuDesk-android-universal.apk"
     }
   ]
 }
